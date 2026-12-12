@@ -14,7 +14,7 @@ Roll Number / PRN: 78
 Course Name: Programming Through Problem Solving (PPS)
 Branch / Department: CSE / First Year (Division A)
 Academic Year: 2026-2027
-GitHub: https:
+GitHub: https:https://github.com/anujakarade9-crypto
 📁 Repository Structure
 
 "assignment1_a.c" - Syntax error fix (missing ";" and "&")
