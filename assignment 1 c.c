@@ -5,14 +5,14 @@
 int main() {
     int count = 5;
 
-        printf("Starting countdown:\n");
+    printf("Starting countdown:\n");
 
-            while (count > 0) {
-                    printf("Count: %d\n", count);
-                            count--;
-                                }
+    while (count > 0) {
+    printf("Count: %d\n", count);
+    count--;
+    }
 
-                                    printf("Done!\n");
+    printf("Done!\n");
 
-                                        return 0;
-                                        }
+    return 0;
+    }
