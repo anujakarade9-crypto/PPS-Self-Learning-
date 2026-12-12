@@ -4,51 +4,50 @@ C
 
 int main()
 {
-    int rollNo;
-        char name[50];
-            char buffer[100];
+int rollNo;
+char name[50];
+char buffer[100];
 
-                // Open file in write mode
-                    FILE *file = fopen("student.txt", "w");
+// Open file in write mode
+FILE *file = fopen("student.txt", "w");
 
-                        if (file == NULL)
-                            {
-                                    printf("Error opening file!");
-                                            return 1;
-                                                }
+if (file == NULL)
+{
+printf("Error opening file!");
+return 1;
+}
 
-                                                    printf("Enter Roll Number: ");
-                                                        scanf("%d", &rollNo);
+printf("Enter Roll Number: ");
+scanf("%d", &rollNo);
 
-                                                            printf("Enter Name: ");
-                                                                scanf("%49s", name);
+printf("Enter Name: ");
+scanf("%49s", name);
 
-                                                                    // Write data into file
-                                                                        fprintf(file, "Roll Number: %d\nName: %s\n",
-                                                                                    rollNo, name);
+// Write data into file
+fprintf(file, "Roll Number: %d\nName: %s\n",
+rollNo, name);
 
-                                                                                        fclose(file);
+fclose(file);
 
-                                                                                            printf("\nData successfully saved!\n");
+printf("\nData successfully saved!\n");
 
-                                                                                                // Open file in read mode
-                                                                                                    file = fopen("student.txt", "r");
+// Open file in read mode
+file = fopen("student.txt", "r");
 
-                                                                                                        if (file == NULL)
-                                                                                                            {
-                                                                                                                    printf("Error reading file!");
-                                                                                                                            return 1;
-                                                                                                                                }
+if (file == NULL)
+{
+printf("Error reading file!");
+return 1;
+}
+printf("\n--- Student Details ---\n");
 
-                                                                                                                                    printf("\n--- Student Details ---\n");
+while (fgets(buffer, sizeof(buffer), file) != NULL)
+{
+printf("%s", buffer);
+}
 
-                                                                                                                                        while (fgets(buffer, sizeof(buffer), file) != NULL)
-                                                                                                                                            {
-                                                                                                                                                    printf("%s", buffer);
-                                                                                                                                                        }
+fclose(file);
 
-                                                                                                                                                            fclose(file);
-
-                                                                                                                                                                return 0;
-                                                                                                                                                                }
+return 0;
+}
                                                                                                                                                                 
