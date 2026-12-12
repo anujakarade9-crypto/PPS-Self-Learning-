@@ -1,5 +1,7 @@
 #include <stdio.h>
-
+/* Snippet C - Infinite loop fixed:
+   count++ made count grow forever, so "count > 0" never became false.
+   count-- makes it move toward 0 and the loop ends. */
 int main() {
     int count = 5;
 
