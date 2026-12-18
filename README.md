@@ -20,7 +20,7 @@ Branch / Department: CSE / First Year (Division A)
 
 Academic Year: 2026-2027
 
-GitHub:https:https://github.com/anujakarade9-crypto
+GitHub:https://github.com/anujakarade9-crypto/PPS-Self-Learning-
 
 📁 Repository Structure
 
